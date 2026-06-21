@@ -1,0 +1,275 @@
+```html
+<!DOCTYPE html>
+<html lang="hi" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashutosh Traders | Sakaldiha, Chandauli</title>
+    <!-- Google Fonts: Poppins (Headings) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-sans bg-slate-50 text-slate-800">
+
+    <!-- 1. Sticky Glassmorphism Navbar -->
+    <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-slate-800 text-white">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex flex-col">
+                <span class="font-heading font-extrabold text-xl sm:text-2xl tracking-tight text-amber-500">Ashutosh</span>
+                <span class="font-heading text-xs sm:text-sm tracking-widest uppercase text-slate-400">Traders</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium">
+                <a href="#home" class="hover:text-amber-500 transition-colors">होम</a>
+                <a href="#products" class="hover:text-amber-500 transition-colors">सामग्री</a>
+                <a href="#calculator" class="hover:text-amber-500 transition-colors">कैलकुलेटर</a>
+                <a href="#rates" class="hover:text-amber-500 transition-colors">आज का भाव</a>
+                <a href="#about" class="hover:text-amber-500 transition-colors font-semibold text-amber-400">सम्पर्क</a>
+            </div>
+            <div>
+                <a href="tel:8953673068" class="bg-amber-500 hover:bg-amber-600 text-slate-900 font-heading font-bold px-5 py-2.5 rounded-lg flex items-center gap-2 shadow-lg shadow-amber-500/20 transition-all transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-phone"></i> <span class="hidden sm:inline">कॉल करें</span>
+                </a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- 2. Hero Section with Premium Construction Background -->
+    <section id="home" class="relative bg-cover bg-center h-[550px] sm:h-[600px] flex items-center" style="background-image: url('https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1920&q=80');">
+        <div class="absolute inset-0 bg-gradient-to-r from-slate-950/90 to-slate-900/70"></div>
+        <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-white w-full">
+            <div class="max-w-2xl">
+                <span class="bg-amber-500/20 text-amber-400 border border-amber-500/30 px-3 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">विश्वसनीय क्वालिटी, सही दाम</span>
+                <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-6xl mt-4 leading-tight">
+                    घर मजबूत बनेगा, <br><span class="text-amber-500">जब सामान सही मिलेगा!</span>
+                </h1>
+                <p class="mt-6 text-lg text-slate-300 leading-relaxed">
+                    आशुतोष ट्रेडर्स (सकलडीहा, चन्दौली) में आपका स्वागत है। हम घर बनाने के लिए सबसे उत्तम दर्जे का सीमेंट, सरिया, पुट्टी, गिट्टी और बालू सही रेट पर डिलीवर करते हैं।
+                </p>
+                <div class="mt-8 flex flex-col sm:flex-row gap-4">
+                    <a href="https://wa.me/918953673068" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-heading font-bold px-8 py-4 rounded-xl text-center flex items-center justify-center gap-3 shadow-lg shadow-emerald-600/20 transition-all">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> ऑर्डर या पूछताछ (WhatsApp)
+                    </a>
+                    <a href="#calculator" class="bg-slate-800/80 hover:bg-slate-800 text-white border border-slate-700 font-heading font-semibold px-8 py-4 rounded-xl text-center backdrop-blur-sm transition-all">
+                        मटेरियल का हिसाब लगाएं
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Core Products Section -->
+    <section id="products" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+            <h2 class="font-heading font-bold text-3xl sm:text-4xl text-slate-900">हमारे यहाँ मिलने वाले मुख्य सामान</h2>
+            <div class="h-1 w-20 bg-amber-500 mx-auto mt-4 rounded-full"></div>
+            <p class="mt-4 text-slate-600">हम केवल असली और ब्रांडेड कंस्ट्रक्शन सामग्री ही रखते हैं ताकि आपके सपनों का घर पीढ़ियों तक मजबूत रहे।</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <!-- Product 1 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1 group">
+                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                    <i class="fa-solid fa-cubes"></i>
+                </div>
+                <h3 class="font-heading font-semibold text-lg text-slate-900">सीमेंट (Cement)</h3>
+                <p class="text-sm text-slate-500 mt-2">सभी टॉप ब्रांड्स जैसे अल्ट्राटेक, एसीसी और अंबुजा उपलब्ध हैं।</p>
+            </div>
+            <!-- Product 2 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1 group">
+                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                    <i class="fa-solid fa-bars-staggered"></i>
+                </div>
+                <h3 class="font-heading font-semibold text-lg text-slate-900">सरिया (TMT Bars)</h3>
+                <p class="text-sm text-slate-500 mt-2">बेहतरीन मजबूती वाले जंग-रोधी TMT स्टील सरिया हर साइज में।</p>
+            </div>
+            <!-- Product 3 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1 group">
+                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                    <i class="fa-solid fa-fill-drip"></i>
+                </div>
+                <h3 class="font-heading font-semibold text-lg text-slate-900">वॉल पुट्टी (Putti)</h3>
+                <p class="text-sm text-slate-500 mt-2">दीवारों को मिले मक्खन जैसी स्मूदनेस और नमी से सुरक्षा।</p>
+            </div>
+            <!-- Product 4 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1 group">
+                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                    <i class="fa-solid fa-mountain"></i>
+                </div>
+                <h3 class="font-heading font-semibold text-lg text-slate-900">गिट्टी (Gitti/Aggregate)</h3>
+                <p class="text-sm text-slate-500 mt-2">पक्के लेंटर और मजबूत पिलर के लिए बेहतरीन कड़क गिट्टी।</p>
+            </div>
+            <!-- Product 5 -->
+            <div class="bg-white p-6 rounded-2xl border border-slate-100 shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-1 group">
+                <div class="w-12 h-12 bg-amber-100 text-amber-600 rounded-xl flex items-center justify-center text-xl font-bold mb-4 group-hover:bg-amber-500 group-hover:text-white transition-all">
+                    <i class="fa-solid fa-trowel-bricks"></i>
+                </div>
+                <h3 class="font-heading font-semibold text-lg text-slate-900">बालू (Sand)</h3>
+                <p class="text-sm text-slate-500 mt-2">बिना मिट्टी वाली साफ लाल बालू, चिनाई और प्लास्टर के लिए उत्तम।</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Interactive Material Calculator Section -->
+    <section id="calculator" class="py-20 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <span class="text-amber-500 font-semibold uppercase tracking-wider">स्मार्ट टूल</span>
+                    <h2 class="font-heading font-bold text-3xl sm:text-4xl mt-2">घर बनाने की सामग्री का अनुमान लगाएं</h2>
+                    <p class="mt-4 text-slate-400 leading-relaxed">
+                        अपने प्लॉट या कमरे का कुल एरिया (Square Feet) नीचे डालें। हमारा कैलकुलेटर आपको एक सामान्य सिविल इंजीनियरिंग मानक के आधार पर लगने वाले सीमेंट, सरिया, बालू और गिट्टी का अनुमानित आंकड़ा तुरंत बता देगा।
+                    </p>
+                    <div class="mt-8 bg-slate-800 p-6 rounded-2xl border border-slate-700">
+                        <label class="block text-sm font-medium text-slate-300 mb-2">प्लॉट/मकान का एरिया दर्ज करें (Sq. Ft.):</label>
+                        <div class="relative">
+                            <input type="number" id="areaInput" placeholder="उदा. 1000" oninput="calculateMaterial()" class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3 text-white focus:outline-none focus:border-amber-500 font-bold text-lg">
+                            <span class="absolute right-4 top-3.5 text-slate-500 font-semibold">Sq. Ft.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Calculator Results Display -->
+                <div class="bg-slate-950 p-8 rounded-3xl border border-slate-800 shadow-2xl">
+                    <h3 class="font-heading font-bold text-xl mb-6 text-amber-500 flex items-center gap-2">
+                        <i class="fa-solid fa-calculator"></i> अनुमानित सामग्री रिपोर्ट:
+                    </h3>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 uppercase tracking-wider block">सीमेंट बोरी</span>
+                            <span id="resCement" class="text-3xl font-extrabold text-white mt-1 block">0</span>
+                        </div>
+                        <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 uppercase tracking-wider block">सरिया / स्टील (Kg)</span>
+                            <span id="resSteel" class="text-3xl font-extrabold text-white mt-1 block">0</span>
+                        </div>
+                        <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 uppercase tracking-wider block">बालू (CFT approx)</span>
+                            <span id="resSand" class="text-3xl font-extrabold text-white mt-1 block">0</span>
+                        </div>
+                        <div class="bg-slate-900 p-4 rounded-xl border border-slate-800 text-center">
+                            <span class="text-xs text-slate-400 uppercase tracking-wider block">गिट्टी (CFT approx)</span>
+                            <span id="resGitti" class="text-3xl font-extrabold text-white mt-1 block">0</span>
+                        </div>
+                    </div>
+                    <p class="text-[11px] text-slate-500 mt-6 text-center italic">
+                        *यह एक अनुमानित आंकड़ा है। वास्तविक जरूरत आपके आर्किटेक्ट या कांट्रैक्टर के नक्शे पर निर्भर करती है।
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Today's Rate Card (आज का भाव) -->
+    <section id="rates" class="py-20 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+            <h2 class="font-heading font-bold text-3xl text-slate-900">आज का बाजार भाव (Daily Rate Card)</h2>
+            <p class="mt-2 text-slate-500 text-sm">नोट: बाजार के उतार-चढ़ाव के कारण रेट बदल सकते हैं, सटीक रेट के लिए कॉल करें।</p>
+        </div>
+        <div class="bg-white rounded-2xl shadow-xl border border-slate-100 overflow-hidden">
+            <div class="bg-amber-500 px-6 py-4 flex justify-between items-center text-slate-900">
+                <span class="font-heading font-bold text-lg"><i class="fa-solid fa-calendar-day mr-2"></i>सामग्री का नाम</span>
+                <span class="font-heading font-bold text-lg">अनुमानित रेट</span>
+            </div>
+            <div class="divide-y divide-slate-100 font-medium">
+                <div class="px-6 py-4 flex justify-between"><span>अल्ट्राटेक सीमेंट (प्रति बोरी)</span><span class="text-slate-900 font-bold">₹ संपर्क करें</span></div>
+                <div class="px-6 py-4 flex justify-between"><span>अंबुजा / ACC सीमेंट (प्रति बोरी)</span><span class="text-slate-900 font-bold">₹ संपर्क करें</span></div>
+                <div class="px-6 py-4 flex justify-between"><span>ब्रांडेड सरिया (TMT स्टील प्रति क्विंटल)</span><span class="text-slate-900 font-bold">₹ संपर्क करें</span></div>
+                <div class="px-6 py-4 flex justify-between"><span>लाल बालू / मौरंग (प्रति CFT)</span><span class="text-slate-900 font-bold">₹ संपर्क करें</span></div>
+                <div class="px-6 py-4 flex justify-between"><span>पक्का गिट्टी (प्रति CFT)</span><span class="text-slate-900 font-bold">₹ संपर्क करें</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. Trusted Brands -->
+    <section class="py-12 bg-slate-100 border-y border-slate-200">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <p class="text-xs font-bold uppercase tracking-widest text-slate-400 mb-6">इन मुख्य ब्रांड्स में हमारा डीलिंग है</p>
+            <div class="flex flex-wrap justify-center items-center gap-10 sm:gap-16 text-slate-500 font-heading font-bold text-xl sm:text-2xl">
+                <span class="tracking-tighter opacity-70 hover:opacity-100 transition-opacity">UltraTech</span>
+                <span class="tracking-tighter opacity-70 hover:opacity-100 transition-opacity">Ambuja Cement</span>
+                <span class="tracking-tighter opacity-70 hover:opacity-100 transition-opacity">ACC CEMENT</span>
+                <span class="tracking-tighter opacity-70 hover:opacity-100 transition-opacity">TATA TISCON</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. About & Contact Section with Maps Navigation -->
+    <section id="about" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Left Side: Address and Navigation -->
+            <div class="flex flex-col justify-between">
+                <div>
+                    <span class="text-amber-600 font-semibold uppercase tracking-wider">दुकान का पता</span>
+                    <h2 class="font-heading font-bold text-3xl text-slate-900 mt-2">आशुतोष ट्रेडर्स</h2>
+                    <p class="text-slate-500 mt-1 font-medium">प्रोफ़ेसर/ओनर: आशुतोष पांडेय</p>
+                    
+                    <p class="mt-6 text-slate-600 leading-relaxed text-lg">
+                        <i class="fa-solid fa-location-dot text-amber-500 mr-2"></i> 
+                        सकलडीहा रोड, जिला- चन्दौली, उत्तर प्रदेश (सकलडीहा लोकल मार्केट)
+                    </p>
+                    <p class="mt-3 text-slate-600">
+                        <i class="fa-solid fa-clock text-amber-500 mr-2"></i> सुबह 08:00 बजे से शाम 07:00 बजे तक (रविवार खुला है)
+                    </p>
+                </div>
+
+                <!-- Google Maps CTA -->
+                <div class="mt-8 p-6 bg-amber-500/10 border border-amber-500/20 rounded-2xl">
+                    <h4 class="font-heading font-bold text-slate-900 text-lg mb-2">दुकान पर आना चाहते हैं?</h4>
+                    <p class="text-sm text-slate-600 mb-4">नीचे दिए गए बटन पर क्लिक करें, यह सीधे आपके मोबाइल में गूगल मैप्स का रास्ता खोल देगा।</p>
+                    <a href="https://www.google.com/maps/search/?api=1&query=Sakaldiha+Chandauli+Uttar+Pradesh" target="_blank" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-800 text-white font-heading font-bold px-6 py-3 rounded-xl inline-flex items-center justify-center gap-2 transition-all">
+                        <i class="fa-solid fa-map-location-dot"></i> दुकान का रास्ता देखें (Google Maps)
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Side: Clean Contact Form -->
+            <div class="bg-white p-8 rounded-3xl border border-slate-100 shadow-xl">
+                <h3 class="font-heading font-bold text-xl text-slate-900 mb-6">हमें संदेश भेजें / कोटेशन मांगें</h3>
+                <form id="contactForm" onsubmit="handleFormSubmit(event)" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">आपका नाम</label>
+                        <input type="text" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-amber-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">मोबाइल नंबर</label>
+                        <input type="tel" required class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-amber-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-500 mb-1">आवश्यक सामग्री और विवरण</label>
+                        <textarea rows="3" required placeholder="उदा. मुझे 50 बोरी सीमेंट और 5 क्विंटल सरिया चाहिए..." class="w-full bg-slate-50 border border-slate-200 rounded-xl px-4 py-3 text-slate-900 focus:outline-none focus:border-amber-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-amber-500 hover:bg-amber-600 text-slate-900 font-heading font-bold py-3.5 rounded-xl shadow-lg shadow-amber-500/10 transition-all">
+                        संदेश सबमिट करें
+                    </button>
+                    <div id="formSuccess" class="hidden text-sm bg-emerald-100 border border-emerald-200 text-emerald-800 p-3 rounded-xl text-center font-medium mt-2 animate-bounce">
+                        🎉 आपका संदेश सुरक्षित भेज दिया गया है! हम जल्द संपर्क करेंगे।
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-slate-950 text-slate-500 py-8 border-t border-slate-900 text-center text-sm">
+        <p>© 2026 Ashutosh Traders. Sakaldiha, Chandauli. All rights reserved.</p>
+    </footer>
+
+    <!-- 8. Floating Mobile WhatsApp Widget -->
+    <a href="https://wa.me/918953673068" target="_blank" class="fixed bottom-6 right-6 z-50 bg-
